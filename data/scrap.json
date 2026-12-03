@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-02 09:00 KST",
+  "updated_at": "2026-12-03 09:00 KST",
   "base_metals": {
-    "copper": 16323,
-    "aluminum": 3787,
+    "copper": 16312,
+    "aluminum": 3753,
     "iron": 424,
-    "zinc": 4713,
-    "tin": 54295,
-    "lead": 2480,
-    "nickel": 21097,
-    "pd": 41530,
-    "rh": 377548,
-    "pt": 56248
+    "zinc": 4683,
+    "tin": 54197,
+    "lead": 2495,
+    "nickel": 20826,
+    "pd": 40156,
+    "rh": 375870,
+    "pt": 57234
   },
   "iron_scrap": [
     {
@@ -66,8 +66,8 @@
       "name_sub": "피복 벗긴 고순도 나동선 (순도 99.9%)",
       "ratio_pct": 95.0,
       "unit": "원/kg",
-      "price": 15507,
-      "retail": 13956
+      "price": 15496,
+      "retail": 13947
     },
     {
       "id": "cu_pipe",
@@ -75,8 +75,8 @@
       "name_sub": "동파이프·부스바·변압기동",
       "ratio_pct": 89.0,
       "unit": "원/kg",
-      "price": 14527,
-      "retail": 13075
+      "price": 14518,
+      "retail": 13066
     },
     {
       "id": "cu_mixed",
@@ -84,8 +84,8 @@
       "name_sub": "모터선·에나멜선·도금동",
       "ratio_pct": 81.0,
       "unit": "원/kg",
-      "price": 13222,
-      "retail": 11899
+      "price": 13213,
+      "retail": 11891
     }
   ],
   "brass": [
@@ -95,8 +95,8 @@
       "name_sub": "황동판·동단조 (Cu 65% + Zn 35%)",
       "ratio_pct": 92.0,
       "unit": "원/kg",
-      "price": 10745,
-      "retail": 9670
+      "price": 10727,
+      "retail": 9654
     },
     {
       "id": "brass_rod",
@@ -104,8 +104,8 @@
       "name_sub": "선반 절삭봉·볼트·너트 (Cu 60% + Zn 40%)",
       "ratio_pct": 86.0,
       "unit": "원/kg",
-      "price": 10044,
-      "retail": 9040
+      "price": 10028,
+      "retail": 9025
     },
     {
       "id": "brass_cast",
@@ -113,8 +113,8 @@
       "name_sub": "수도꼭지·수전금구·배관 밸브",
       "ratio_pct": 74.0,
       "unit": "원/kg",
-      "price": 8642,
-      "retail": 7778
+      "price": 8628,
+      "retail": 7766
     }
   ],
   "aluminum": [
@@ -124,8 +124,8 @@
       "name_sub": "납추·타이어 완전 분리 고순도 휠",
       "ratio_pct": 92.0,
       "unit": "원/kg",
-      "price": 3484,
-      "retail": 3136
+      "price": 3453,
+      "retail": 3107
     },
     {
       "id": "al_engine",
@@ -133,8 +133,8 @@
       "name_sub": "철 부속 분리 엔진 블록·변속기 케이스",
       "ratio_pct": 85.0,
       "unit": "원/kg",
-      "price": 3219,
-      "retail": 2897
+      "price": 3190,
+      "retail": 2871
     },
     {
       "id": "al_sash",
@@ -142,8 +142,8 @@
       "name_sub": "창호 프로파일 (페인트/부속 제거 6063재)",
       "ratio_pct": 82.0,
       "unit": "원/kg",
-      "price": 3105,
-      "retail": 2795
+      "price": 3077,
+      "retail": 2770
     },
     {
       "id": "al_can",
@@ -151,8 +151,8 @@
       "name_sub": "음료수 캔 압축 베일",
       "ratio_pct": 50.0,
       "unit": "원/kg",
-      "price": 1894,
-      "retail": 1704
+      "price": 1876,
+      "retail": 1689
     }
   ],
   "special": [
@@ -171,8 +171,8 @@
       "name_sub": "아연 합금 주물 부속",
       "ratio_pct": 68.0,
       "unit": "원/kg",
-      "price": 3205,
-      "retail": 2884
+      "price": 3184,
+      "retail": 2866
     },
     {
       "id": "tin_solder",
@@ -180,8 +180,8 @@
       "name_sub": "전자 솔더·화이트메탈 베어링",
       "ratio_pct": 78.0,
       "unit": "원/kg",
-      "price": 42350,
-      "retail": 38115
+      "price": 42274,
+      "retail": 38046
     }
   ],
   "pps_table": [
@@ -290,14 +290,14 @@
       "models": "아반떼 N라인 · 쏘나타 터보 · 벨로스터",
       "spec_desc": "출고 당시 순정 정품 촉매 기준 (당일 PGM 시세 및 실무할인 반영)",
       "min_quote": 170000,
-      "max_quote": 200000
+      "max_quote": 190000
     },
     {
       "id": "mpi",
       "name": "자연흡기 가솔린 (1.0~1.6 MPi)",
       "models": "모닝 · 레이 · 아반떼HD/AD MPi",
       "spec_desc": "출고 당시 순정 정품 촉매 기준 (당일 PGM 시세 및 실무할인 반영)",
-      "min_quote": 80000,
+      "min_quote": 70000,
       "max_quote": 80000
     },
     {
@@ -306,7 +306,7 @@
       "models": "니로 · 아반떼 · 쏘나타 · K5 HEV",
       "spec_desc": "출고 당시 순정 정품 촉매 기준 (당일 PGM 시세 및 실무할인 반영)",
       "min_quote": 140000,
-      "max_quote": 160000
+      "max_quote": 150000
     },
     {
       "id": "dpf",
