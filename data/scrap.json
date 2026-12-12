@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-11 09:00 KST",
+  "updated_at": "2026-12-12 09:00 KST",
   "base_metals": {
-    "copper": 15937,
+    "copper": 15772,
     "aluminum": 3649,
     "iron": 424,
-    "zinc": 4586,
-    "tin": 55005,
-    "lead": 2500,
-    "nickel": 20119,
-    "pd": 39211,
-    "rh": 366137,
-    "pt": 55444
+    "zinc": 4601,
+    "tin": 55300,
+    "lead": 2493,
+    "nickel": 20210,
+    "pd": 38818,
+    "rh": 367049,
+    "pt": 54959
   },
   "iron_scrap": [
     {
@@ -66,8 +66,8 @@
       "name_sub": "피복 벗긴 고순도 나동선 (순도 99.9%)",
       "ratio_pct": 95.0,
       "unit": "원/kg",
-      "price": 15140,
-      "retail": 13626
+      "price": 14983,
+      "retail": 13485
     },
     {
       "id": "cu_pipe",
@@ -75,8 +75,8 @@
       "name_sub": "동파이프·부스바·변압기동",
       "ratio_pct": 89.0,
       "unit": "원/kg",
-      "price": 14184,
-      "retail": 12766
+      "price": 14037,
+      "retail": 12633
     },
     {
       "id": "cu_mixed",
@@ -84,8 +84,8 @@
       "name_sub": "모터선·에나멜선·도금동",
       "ratio_pct": 81.0,
       "unit": "원/kg",
-      "price": 12909,
-      "retail": 11618
+      "price": 12775,
+      "retail": 11498
     }
   ],
   "brass": [
@@ -95,8 +95,8 @@
       "name_sub": "황동판·동단조 (Cu 65% + Zn 35%)",
       "ratio_pct": 92.0,
       "unit": "원/kg",
-      "price": 10485,
-      "retail": 9437
+      "price": 10400,
+      "retail": 9360
     },
     {
       "id": "brass_rod",
@@ -104,8 +104,8 @@
       "name_sub": "선반 절삭봉·볼트·너트 (Cu 60% + Zn 40%)",
       "ratio_pct": 86.0,
       "unit": "원/kg",
-      "price": 9801,
-      "retail": 8821
+      "price": 9721,
+      "retail": 8749
     },
     {
       "id": "brass_cast",
@@ -113,8 +113,8 @@
       "name_sub": "수도꼭지·수전금구·배관 밸브",
       "ratio_pct": 74.0,
       "unit": "원/kg",
-      "price": 8434,
-      "retail": 7590
+      "price": 8365,
+      "retail": 7528
     }
   ],
   "aluminum": [
@@ -171,8 +171,8 @@
       "name_sub": "아연 합금 주물 부속",
       "ratio_pct": 68.0,
       "unit": "원/kg",
-      "price": 3118,
-      "retail": 2807
+      "price": 3129,
+      "retail": 2816
     },
     {
       "id": "tin_solder",
@@ -180,8 +180,8 @@
       "name_sub": "전자 솔더·화이트메탈 베어링",
       "ratio_pct": 78.0,
       "unit": "원/kg",
-      "price": 42904,
-      "retail": 38614
+      "price": 43134,
+      "retail": 38821
     }
   ],
   "pps_table": [
