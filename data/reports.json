@@ -1,18 +1,18 @@
 [
   {
-    "id": "rep_2026-12-23_iron_scrap",
+    "id": "rep_2026-12-24_iron_scrap",
     "metal_key": "iron_scrap",
     "name_kr": "철스크랩",
     "name_en": "Steel Scrap",
     "category": "steel",
     "badge": "제강사 고철",
-    "title": "[2026-12-23] 철스크랩 일일 리포트: 국내 전기로 제강사 마당 야드 재고 유지 및 분할 구매 기조 지속",
-    "date": "2026-12-23",
-    "pub_datetime": "2026년 12월 23일(수) 09:00 정기고시",
+    "title": "[2026-12-24] 철스크랩 일일 리포트: 국내 전기로 제강사 마당 야드 재고 유지 및 분할 구매 기조 지속",
+    "date": "2026-12-24",
+    "pub_datetime": "2026년 12월 24일(목) 09:00 정기고시",
     "author": "MetalsTerminal Scrap Desk",
-    "article_url": "articles/2026-12-23-iron_scrap.html",
-    "current_price": "523 원/kg",
-    "raw_usd": "$391/t",
+    "article_url": "articles/2026-12-24-iron_scrap.html",
+    "current_price": "525 원/kg",
+    "raw_usd": "$392/t",
     "ai_analysis": {
       "engine": "Gemini Flash",
       "issue_verdict": "단순 시황 (국내 전기로 제강사 마당 야드 재고 유지 및 분할 구매 기조 지속)",
@@ -28,11 +28,18 @@
     },
     "recent_news": [
       {
+        "media": "스틸데일리",
+        "title": "현대제철 24일 철 스크랩 구매가격 인하",
+        "date": "2026-12-17 06:20",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vMXhrTTJlRU5vbC1oVGJ0UGZxNDNjNkZFcHJydDUzN19FcWE3cXZRSXlrV0pycTNFNlFIWmtxVXR3T20zbHhBcDNCV05MbnZHMHZsWFZ2eXY0MUVVWU9LX3ZqZkMtWHZlQmhzVGg0aG_SAXRBVV95cUxNVW1yQWU0bGlyR2I0US1jRm1CbDlIaHZ0Q1EwbjhwOGRuMlNXRTFXTnVEemwycmF6LUFibVVuV3FENzc0V1BqUklndU10MEI0X2FLSDZvVVl4WEVCVW9YVGg5bjdRMkh2WjZxX1dXNlYtMGZiUA?oc=5",
+        "snippet": "현대제철 24일 철 스크랩 구매가격 인하 &nbsp;&nbsp; 스틸데일리"
+      },
+      {
         "media": "철강금속신문",
-        "title": "대한제강 이어 현대제철 철스크랩 12차 인하 동참…\"마지막까지 묻지마 인하\"",
-        "date": "2026-12-17 03:30",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EVkZITDVGemE3X1hXTG5SdlZQb3hYdjZ0Z0EyYlpVa0xjMU1lYk1jc0NlVkFDWmcxSlVvRHlyZnVxS0xIUVlRMjJ4SlF5cmc4VW5YaDY0T3Nkcnlpbm01REhOdTMyT0xFN1E?oc=5",
-        "snippet": "대한제강 이어 현대제철 철스크랩 12차 인하 동참…\"마지막까지 묻지마 인하\" &nbsp;&nbsp; 철강금속신문"
+        "title": "철강자원協, 철스크랩 수출 제한 재검토 촉구…\"업계 경영난 가중 우려\"",
+        "date": "2026-12-20 21:30",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HNHdWQ2Z3NjRoSVEyRHNuWXFZVHd2NVVqbGx2NkFqTGEzWlJJSVVXM1BDbzVEaVVhNGU3TVdyYjNuSjR5UEpsOFlNTnY5MmFYSTZvYzFESzdDZnZXMVZBNXJTUlc?oc=5",
+        "snippet": "철강자원協, 철스크랩 수출 제한 재검토 촉구…\"업계 경영난 가중 우려\" &nbsp;&nbsp; 철강금속신문"
       },
       {
         "media": "페로타임즈",
@@ -42,42 +49,35 @@
         "snippet": "태웅·환영철강, 철스크랩 매입價 인하…성탄절 입고 일정 조정 &nbsp;&nbsp; 페로타임즈"
       },
       {
-        "media": "글로벌이코노믹",
-        "title": "현대제철, 당진에 시험용 전기로 구축…저탄소 자동차강판 기술 확보 속도",
-        "date": "2026-12-16 08:00",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSWo1cnNNQkJUTFZTcDhRcmlNTk92Q2stamRTLW4wRTJKU3RCUms3UURHSTJhTE12TUt5ZDVNYXE2Ukx4T0ZENVZ3Zk81em1nREFPaGM3bEhRaGxmUkl2MVY0TnRTakllV1E0N2hjV3h2aFpyYWRuNGpBSmxxdlV2LUVWclc?oc=5",
-        "snippet": "현대제철, 당진에 시험용 전기로 구축…저탄소 자동차강판 기술 확보 속도 &nbsp;&nbsp; 글로벌이코노믹"
-      },
-      {
         "media": "스틸데일리",
-        "title": "철 스크랩 업계에 부는 '중국산 바람'",
-        "date": "2026-12-16 20:15",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUTHpfclVRZkNhbmh0S1Bza0twRGp5anZZSjctZTh0OVBDbFBqbFdCRUFEVXdFd2czUjBPc1JXaUktcThJemRvS3FIcWZ2SElxRnBFeDhxV01LdUplMkVvMS00VTFQenJOZk94VnYwaUvSAXRBVV95cUxOdkZOTnFFSWtlNURCeExFcUhueVg0cXQ5Z3RYM2syRjdUQWRmUXRHaks4RU9nRGRweEdMcTZwMHBYVkJBRjlTMkNsMFFRUzR4ekJqd2h5T3BISDgwS29wRXRoWFJ1WVNmX2RyYXFyb3djb09QYw?oc=5",
-        "snippet": "철 스크랩 업계에 부는 '중국산 바람' &nbsp;&nbsp; 스틸데일리"
+        "title": "동국제강 인천 포항, 24일 철스크랩 인하",
+        "date": "2026-12-17 07:20",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wVDJrNWFVSUgwYkdHSEo0X0FBbEcyUDFVd0pZQVBWRHpQNjY2YzhTU0loeUpsZ0hkRHFUVmszRHE5ZXBwM0NSWERuQUhuSDYyc2xGQ2NQYUtPeFVtdkNuVlMxWHlaN2ZGTE5OdTFLME3SAXRBVV95cUxNaXR0RUVxUV9nLVYwd0dWMGk3ZUlmWGYxR3RxWGNQQlJLRnhKMlBlYmxRZUUxc2VlSUNtQVdCUFlJeVQwV1F1MWJjSk9KSThCMXNGQ0FPZVRjREVNWm8xT3E4Mk5oNUcxN3RZdjBROGxVQmR5dw?oc=5",
+        "snippet": "동국제강 인천 포항, 24일 철스크랩 인하 &nbsp;&nbsp; 스틸데일리"
       },
       {
-        "media": "빅데이터뉴스",
-        "title": "[현대코퍼레이션50년-20]바다를 메워 육지로 만들 중고선을 긴급 수배하라",
-        "date": "2026-12-23 02:33",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91b1JEdlBuT3lJYXVtbXFQbldVd0RycXBldnhGVzNCZ3Q3ZUdONFNwWmF6aTZUVUdmdWpDLU9sNFlweVo1T19sd19LTDJ6cVBjUERxaXpRRU1ocEVLMjRHc2E2cUNNSW9DVFNIRVpldVNhM3NDTGlPOWw5Mk8?oc=5",
-        "snippet": "[현대코퍼레이션50년-20]바다를 메워 육지로 만들 중고선을 긴급 수배하라 &nbsp;&nbsp; 빅데이터뉴스"
+        "media": "비즈니스포스트",
+        "title": "[Who Is ?] 장선익 동국제강 경영부문장 사장",
+        "date": "2026-12-20 22:00",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nd3ExNHM3dndFQXJkSDFMNmdlQi1qMGluYmVxQllObk16WUhsT3NXaVZWeFVVbzFhUVdFVjhibFRVckl6N21zUGkydFd4SnMxZmJQOFZ3a0VQX3dwcUtuRzNSV1RZSzhYejVKRGRIUHV3NUE?oc=5",
+        "snippet": "[Who Is ?] 장선익 동국제강 경영부문장 사장 &nbsp;&nbsp; 비즈니스포스트"
       }
     ]
   },
   {
-    "id": "rep_2026-12-23_copper",
+    "id": "rep_2026-12-24_copper",
     "metal_key": "copper",
     "name_kr": "구리",
     "name_en": "Copper",
     "category": "copper",
     "badge": "LME 전기동",
-    "title": "[2026-12-23] 구리 일일 리포트: 남미 주요 광산 파업 우려 및 에너지 전환 수요 증가로 구조적 수급 ...",
-    "date": "2026-12-23",
-    "pub_datetime": "2026년 12월 23일(수) 09:00 정기고시",
+    "title": "[2026-12-24] 구리 일일 리포트: 남미 주요 광산 파업 우려 및 에너지 전환 수요 증가로 구조적 수급 ...",
+    "date": "2026-12-24",
+    "pub_datetime": "2026년 12월 24일(목) 09:00 정기고시",
     "author": "MetalsTerminal Scrap Desk",
-    "article_url": "articles/2026-12-23-copper.html",
-    "current_price": "15,858 원/kg",
-    "raw_usd": "$11,852/t",
+    "article_url": "articles/2026-12-24-copper.html",
+    "current_price": "16,059 원/kg",
+    "raw_usd": "$12,008/t",
     "ai_analysis": {
       "engine": "Gemini Flash",
       "issue_verdict": "중요 이슈 발생 (남미 주요 광산 파업 우려 및 에너지 전환 수요 증가로 구조적 수급 불안 심리 고조)",
@@ -107,42 +107,42 @@
         "snippet": "폭설·오염에 멈춘 칠레 광산…구리 가격 1만2180달러 돌파 &nbsp;&nbsp; ESG비즈니스리뷰"
       },
       {
+        "media": "Daum",
+        "title": "효성중공업, 美 JV 선수금 2조6000억…구리값 2만원은 변수",
+        "date": "2026-12-19 08:43",
+        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1RZ0x3a1hRaEJHZHdBQnM3OThDeEpfdkVIb1VBMjNBX2o5RzkyQlhGR1o2Vm0tbm5lNllqTEJWdXRSSUNzeEE?oc=5",
+        "snippet": "효성중공업, 美 JV 선수금 2조6000억…구리값 2만원은 변수 &nbsp;&nbsp; Daum"
+      },
+      {
         "media": "IDNFinancials",
-        "title": "구리 가격, AI 수요에 힘입어 2.4% 반등",
-        "date": "2026-12-17 07:20",
-        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWHRJV1B1d1d2N0xaa2xrRXVXMTA2U2JjOFNaWXpuOGNUQ3Mxaks1S3hmVXNRaXc0MzRLVzhTMTdtOHVSU0k2LXBQTGw2MGJpUlA3Q0MxWVVuYkZIbGw4LVF0cHNnWVIxVE9hZXpmVnJaMnQ5dHFZZDhiR09SamRGYnFCQkEtOEY4SWZGWkptQUFrUEx0ZjVmSVAtalBKSDFXZXl5bm5XcnNaaEpOZm9MdE8yVEpXRXAyb1lIZVhnUEY4Yjh1MlRoMl9iaENYbTA3a3NGYklZWmZURUxZbkdoN3dvc1Q1TTZwZl9vbmRyM0xtUWFZdHc?oc=5",
-        "snippet": "구리 가격, AI 수요에 힘입어 2.4% 반등 &nbsp;&nbsp; IDNFinancials"
+        "title": "구리 가격, 2027년 조정 위험... 원인은 이것",
+        "date": "2026-12-21 01:00",
+        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRXRURkdjZ2ZENjYxMUt2QkhGOURtSU9hS2c0NDRTamhNZ3V3Y0UyOGtBRXlDTExuR2tMc2NmUUlEbXlfa1czSW9vNWR0bUpPYUlnYUdfRWVzbG5IWVlLNDNFZ0RzQngyeVg1LVJTX1k3RkVfOUJZeHBGNjFoX1ZLaGFtNFJPc1ZnT09lZW5nNHhZUjVLVDJSZHFYYmRKckF0UlpwQ2prdC13WktFMmx3MDU1SVRmcnpSNFZLc1hIQ1RnNXk3OGhGT2hTU1FZTDlZTEVrM0dNMUEyWG44QTJUTTQtRDBUYXgwc2tTT0lkdm95Ull2cW9VbEFTaS03MkRWcl9vWW0tcy05X1ox?oc=5",
+        "snippet": "구리 가격, 2027년 조정 위험... 원인은 이것 &nbsp;&nbsp; IDNFinancials"
       },
       {
-        "media": "이데일리",
-        "title": "구리값 1년 만에 최저인데…中선 웃돈 하루 새 두 배 ‘쑥’",
-        "date": "2026-12-16 04:52",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUWxYMXRnMy02bmhiVjBJQ0tjTGdmdGExR3R2Nnl2V2c0N0xMSkVaS3RLZ2hycEVGTUZYYVVoN1Jnem1xUy1ydm9Bc1ZKaUdpMjBSZ1M4QmpzZ28xUGktZzlZR1lvRnhNdlRNbk1la3lRYTNpdTctb095NkFlWE5IZg?oc=5",
-        "snippet": "구리값 1년 만에 최저인데…中선 웃돈 하루 새 두 배 ‘쑥’ &nbsp;&nbsp; 이데일리"
-      },
-      {
-        "media": "핀포인트뉴스",
-        "title": "구리 가격 다시 오르나…풍산·LS·대한전선에 '시선 집중'",
-        "date": "2026-12-22 07:38",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzR2EtMnFfRlcyUlBjb3BUOXJkeldySUU1aUNhSFR1M0lSdXAtbUFHQ0V3SVdrUGJuWUFjcUpNMEw2NGpmM1IyRnhoTGRlQlQta1lhOVhpWVdEdW5DZVdqZTd0ZG9GRHdkcElvSExCbW5qb1nSAXdBVV95cUxQNkFySmFqTmMtdk1kaldiMUI4bnFsQXJ2SGlkVWFWY1k1cXFRWHNEeG5KQXB2YS16RWtDbTkyMmVSMUYyYVd1alRjdGY2ODdpa0NwTjBpMnNJRG1Td3RuNkFOdUdYTnZ1d043REkyeThMMXdSMmV4aw?oc=5",
-        "snippet": "구리 가격 다시 오르나…풍산·LS·대한전선에 '시선 집중' &nbsp;&nbsp; 핀포인트뉴스"
+        "media": "CNews",
+        "title": "LS전선, 美 버지니아에 희토류 영구자석·구리 소재 생산기지 구축",
+        "date": "2026-12-21 01:00",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1GbDU0Qk9FU0U4aHBmTnNqVlk0V01Kc20xQ0VIQkU3aUhJMmNkanp2SnhMVVRXVGtKSWQyVW1QSHp1V3V4Y0N5eXYtdkRRWjNzSjMtMU1VNDkwNk5VdWJWck5zZWVUOW1NVjdpcE41RUFNUUdtUGJZ?oc=5",
+        "snippet": "LS전선, 美 버지니아에 희토류 영구자석·구리 소재 생산기지 구축 &nbsp;&nbsp; CNews"
       }
     ]
   },
   {
-    "id": "rep_2026-12-23_aluminum",
+    "id": "rep_2026-12-24_aluminum",
     "metal_key": "aluminum",
     "name_kr": "알루미늄",
     "name_en": "Aluminum",
     "category": "aluminum",
     "badge": "LME 알루미늄",
-    "title": "[2026-12-23] 알루미늄 일일 리포트: 기니 보크사이트 수출 통제 및 중국 제련소 생산 캡으로 원가 상승 압력",
-    "date": "2026-12-23",
-    "pub_datetime": "2026년 12월 23일(수) 09:00 정기고시",
+    "title": "[2026-12-24] 알루미늄 일일 리포트: 기니 보크사이트 수출 통제 및 중국 제련소 생산 캡으로 원가 상승 압력",
+    "date": "2026-12-24",
+    "pub_datetime": "2026년 12월 24일(목) 09:00 정기고시",
     "author": "MetalsTerminal Scrap Desk",
-    "article_url": "articles/2026-12-23-aluminum.html",
-    "current_price": "3,598 원/kg",
-    "raw_usd": "$2,689/t",
+    "article_url": "articles/2026-12-24-aluminum.html",
+    "current_price": "3,532 원/kg",
+    "raw_usd": "$2,641/t",
     "ai_analysis": {
       "engine": "Gemini Flash",
       "issue_verdict": "중요 이슈 발생 (기니 보크사이트 수출 통제 및 중국 제련소 생산 캡으로 원가 상승 압력)",
@@ -159,10 +159,24 @@
     "recent_news": [
       {
         "media": "페로타임즈",
-        "title": "[LME-1218] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납",
-        "date": "2026-12-21 00:10",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mUERPNmlvcEdSempXR1pwN0ZRMnYxRFRhLWZyTjVDZ2xDcHJidnFWTHNESWFmQ2FIckx1dmd4OVNDT2gxa0R5blhnUkNXeW1nX3pSd0xDbzhGUFlfUUpyZkN0aExwQ3lKS05fVg?oc=5",
-        "snippet": "[LME-1218] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납 &nbsp;&nbsp; 페로타임즈"
+        "title": "[LME-1222] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납",
+        "date": "2026-12-23 00:10",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94b3NHN2hXdXdhSG9YbkR6dkliaG1RQktsSWp1ZXR6Q2NhUDN2RGxRTUNTS3dZUEVKY2tmaWJfU05KYmlRRkdkakcwV01aYlNySlUteHdkVlFJMkdCMGg4SW43VG02QzhBMm1SRw?oc=5",
+        "snippet": "[LME-1222] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납 &nbsp;&nbsp; 페로타임즈"
+      },
+      {
+        "media": "TradingView",
+        "title": "소식통 “스퀴즈, LME 알루미늄 벤치마크 지위 위협”",
+        "date": "2026-12-22 12:39",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBadDRFTDZTcXRab3Faenh5SG5Id0o4WVBmMVFUQ0xNcjlrMkItOWJ5VHpsNWxCcFZ4Q3Z0TnlaNHkzTmQwWVdoUFczNHFuUzJoS0k0c2VJampLSzZjeVdGckJhRHIxYXQ5dFM3NHNlbmloVVlscEJB?oc=5",
+        "snippet": "소식통 “스퀴즈, LME 알루미늄 벤치마크 지위 위협” &nbsp;&nbsp; TradingView"
+      },
+      {
+        "media": "산업일보",
+        "title": "[알루미늄 시황] 공급 확대 우려에 15개월 만의 최저…LME 재고 5,600톤 증가",
+        "date": "2026-12-23 21:56",
+        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBkX09yMFh1RF9JOEJ3ZTFmVDd6ZDVHTVpqbnQ1TGZscE1xNHBndHQ4Wk9UbjNmc3Z1MVNzaWVob2RxSnRf?oc=5",
+        "snippet": "[알루미늄 시황] 공급 확대 우려에 15개월 만의 최저…LME 재고 5,600톤 증가 &nbsp;&nbsp; 산업일보"
       },
       {
         "media": "국제통상신문",
@@ -172,42 +186,28 @@
         "snippet": "[기획-글로벌 자원전선] 태국, 철·구리·알루미늄 스크랩 수출에 50% 관세…원자재 공급망 보호 강화 &nbsp;&nbsp; 국제통상신문"
       },
       {
-        "media": "TradingView",
-        "title": "소식통 “스퀴즈, LME 알루미늄 벤치마크 지위 위협”",
-        "date": "2026-12-22 12:39",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zRG5VNTNUTmtDM1p4TUFNNFlYTW1Ucjh4WW9hcFpZRUNISHZpVVBTQmU0N0ZnVnhYbVZ5Qjl5MWtsUk04UENnajBCMEdjTFhTYmtoSmduYm5UVl9kV0lNTHNuS3MwWkFrdlpNWUZtakZ3cmREdUphRg?oc=5",
-        "snippet": "소식통 “스퀴즈, LME 알루미늄 벤치마크 지위 위협” &nbsp;&nbsp; TradingView"
-      },
-      {
         "media": "임팩트온",
         "title": "재생 알루미늄, 에너지 95% 덜 쓰고도 CBAM 비용 더 낼 수도…스크랩 출처가 변수",
         "date": "2026-12-23 02:40",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MVy15b0pNWTZab1o2VzhvMG9aeE1IS0V1a3lUbzkyRmUzaVNvMW9PblpfeWNpTmVuRDUtcUVlRmVveV9MMmFmR0s1MHhDV0d5T2h0RXV5TkVuWko2VjZmWmlPM1dnNHNyaHc?oc=5",
         "snippet": "재생 알루미늄, 에너지 95% 덜 쓰고도 CBAM 비용 더 낼 수도…스크랩 출처가 변수 &nbsp;&nbsp; 임팩트온"
-      },
-      {
-        "media": "Vietnam.vn",
-        "title": "알루미늄 시장은 심각한 공급 부족을 겪고 있으며, 이로 인해 생산 비용이 상승하고 있습니다.",
-        "date": "2026-12-19 01:25",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa1FJdDI1WTdnT29qNFRYZmxEY01JYTdsaGk2RkFXWnpkc2lRWWtweHNUdUI3UmoyR1dSVEFsRmlRNUlmWW44WTFGZXR4b0dQdV9ib1JLbVFrU202THluSWZSNGxxbXFEUFV5S05IQUlyel9JMjgtc2pWMG95dG14NktBNEVPUWdoSGJvdWxJWXFXV0p3eGFUZzVB?oc=5",
-        "snippet": "알루미늄 시장은 심각한 공급 부족을 겪고 있으며, 이로 인해 생산 비용이 상승하고 있습니다. &nbsp;&nbsp; Vietnam.vn"
       }
     ]
   },
   {
-    "id": "rep_2026-12-23_zinc",
+    "id": "rep_2026-12-24_zinc",
     "metal_key": "zinc",
     "name_kr": "아연",
     "name_en": "Zinc",
     "category": "zinc",
     "badge": "LME 아연",
-    "title": "[2026-12-23] 아연 일일 리포트: TC) 사상 최저 수준 지속",
-    "date": "2026-12-23",
-    "pub_datetime": "2026년 12월 23일(수) 09:00 정기고시",
+    "title": "[2026-12-24] 아연 일일 리포트: TC) 사상 최저 수준 지속",
+    "date": "2026-12-24",
+    "pub_datetime": "2026년 12월 24일(목) 09:00 정기고시",
     "author": "MetalsTerminal Scrap Desk",
-    "article_url": "articles/2026-12-23-zinc.html",
-    "current_price": "4,759 원/kg",
-    "raw_usd": "$3,557/t",
+    "article_url": "articles/2026-12-24-zinc.html",
+    "current_price": "4,842 원/kg",
+    "raw_usd": "$3,621/t",
     "ai_analysis": {
       "engine": "Gemini Flash",
       "issue_verdict": "단순 시황 (글로벌 아연 정광 제련 수수료(TC) 사상 최저 수준 지속)",
@@ -231,48 +231,48 @@
       },
       {
         "media": "페로타임즈",
-        "title": "[LME-1221] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납",
-        "date": "2026-12-22 00:10",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TNGRLb29mdGstLW9lWUVuZGN4YlZWY21Cd2Z4R0RWZU9nUFc5aDViOE5CaDl4Y3JFMlo0V3UxZlJjT2daVmlJN3JXeE5ZV0ZLWUxYSFNZcFFyVGVEOUdpdTYxTm02NktPeENkdg?oc=5",
-        "snippet": "[LME-1221] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납 &nbsp;&nbsp; 페로타임즈"
+        "title": "[LME-1222] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납",
+        "date": "2026-12-23 00:10",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94b3NHN2hXdXdhSG9YbkR6dkliaG1RQktsSWp1ZXR6Q2NhUDN2RGxRTUNTS3dZUEVKY2tmaWJfU05KYmlRRkdkakcwV01aYlNySlUteHdkVlFJMkdCMGg4SW43VG02QzhBMm1SRw?oc=5",
+        "snippet": "[LME-1222] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납 &nbsp;&nbsp; 페로타임즈"
       },
       {
         "media": "일요주간",
         "title": "고려아연, 제련·신사업 성과로 '대한민국 신성장경영대상' 수상",
         "date": "2026-12-21 01:12",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ISW1LRkxVOFZSTmNKTWZwVTJ6QU1CNVVNRFNYQnNlcXJBc2Iya3BpVmttX0VUbXFVcXNSbko3OG9jWWtRbE1fVGlBRzNCSHRWekMtWlY3dzFiSktyeDdYRG5WMmw0Yk9PUFlUVEtGUUxPUdIBckFVX3lxTE1ISW1LRkxVOFZSTmNKTWZwVTJ6QU1CNVVNRFNYQnNlcXJBc2Iya3BpVmttX0VUbXFVcXNSbko3OG9jWWtRbE1fVGlBRzNCSHRWekMtWlY3dzFiSktyeDdYRG5WMmw0Yk9PUFlUVEtGUUxPUQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9UZWVWMGhJZm5fSlBjd2NHdTZfazJTM3BNc0FEeE5lVmRGaXNrZEU0MW50WGEzTVlfeWdlOGstbE9TNnFkamVCa09CMUM1NGsyMzItcW9WOHg4QUQxdHVHbE9ReGIyVWdvTDBzZVIydVVybENEVUtlRNIBckFVX3lxTE1ISW1LRkxVOFZSTmNKTWZwVTJ6QU1CNVVNRFNYQnNlcXJBc2Iya3BpVmttX0VUbXFVcXNSbko3OG9jWWtRbE1fVGlBRzNCSHRWekMtWlY3dzFiSktyeDdYRG5WMmw0Yk9PUFlUVEtGUUxPUQ?oc=5",
         "snippet": "고려아연, 제련·신사업 성과로 '대한민국 신성장경영대상' 수상 &nbsp;&nbsp; 일요주간"
       },
       {
-        "media": "Chosunbiz",
-        "title": "갈라섰는데 가끔은 만난다… 영풍과 황산 거래 끊고 귀금속재는 사는 고려아연",
-        "date": "2026-12-18 01:00",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVcyaVl5OVloaExyMVB5RkNmaE1BRHJwRHI0X09naVZWT1NLd0p5RVdnNjRzcFF6MHkwUnFxckdGUlNOc2FRRGZ2bHYtV0ZhcVU2N0R2U0M5VDNnS1NGd1NDM1FBLW1LbVZ3bkZrODk0UWZQMkhmRnd6REJqVk5RRU5pT0XSAZgBQVVfeXFMTllTTWcxZ3R1a2VqYVo4YmFjX1BybUZRTzZPUXowRUhDZ1diekVrSllVaWxCSEVHMjB4UGxKT3U4VDFfcG1MOTV6ZUdjeHUyUTBVTXpTdEFXcmloQzJSN1NLLTUxcXVvNVpwRFg0Ymhqa1FPUWxQV3liNFNXYUxoSjNrN0RKaXJOblU3YjJJWWVKLThtRW9QVnQ?oc=5",
-        "snippet": "갈라섰는데 가끔은 만난다… 영풍과 황산 거래 끊고 귀금속재는 사는 고려아연 &nbsp;&nbsp; Chosunbiz"
+        "media": "Shanghai Metals Market",
+        "title": "2026년 11월 다이캐스팅 아연 합금 수출입 동향 계속 엇갈려: 수입은 전년 동월 대비 감소, 수출은 전월 대비 감소",
+        "date": "2026-12-21 06:55",
+        "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxNX29MNWVxUTllOVQ4Wm9yY2prRmhQb3hlUXN3RjliTkl3QmhMMWlMNW5SRjU1WFJFc0RENVUwa3JhUlg3R09ROTlQeGlwNjBvemJfVXdKRGplbzFSdWVReEVoMXlPZlRxQ25rZXlBZnJ4dUR1YW5nOWhXM0R5QzF6NXBsSTFoc3QyT2J3WlZkWmxKbGxkT1JkMnJBTzhKY0c3TGFxLW5yWkhTMklXNDdDOTN0QkNReExJOGowNThzRjhWNE14S2VlZjFHMUwzXzRwS1E5NkFod092T3dYYU96a3ZQRlVadExET2Zla2ZNazh3dXNPLTBMTXZCNFVkTjZ6eDdzdjJSTFdkbThwdk1jVkNtX0dOaDNNUTd4QXJCMkh3OWdGQ3hwWGs4ZTd0UEhKMHUxZEFIcUtNekZ6ZWxVU05lQ2picm5ZSHQxRF9GdHpoaXI3bkRQZ0ZLeTVXNnRZbnhaQVNZd2dRZV9JdGtGbFhOaUZTNlN6VVVuM1p0cFFGUFQwWFlhMTI4WXJFZGdVUlV0bFBoSGNUSjlmemdaSzNiVldHeks3UTFWd0owdWRZOUlpNDVwRk1fMXBDLUY3V2QwR0JRNGxSa3NsT05WdHJRTGdTVlZuWUM5VkpqeHlRMENQM0lCLUswUEt5TFlNYnFLSTNJNllXaW1tYjQ1N2NZcS16TFFhMjVXeDZWRjdpTjRKY25Wam55YkdsX2xGTndmQkIxOVBfSDVScTZ1MmNNWVlWaFp0RGdxVTJEb1JJakhwWHB1ek9NMHBJYUFqcTUyUHV3ZEpYVUZIQ25ZREhLWHZxdGFHRnlDN3VENGlYV2l4cGkwUDBuSnRITExabkZ2Q1Y3ajFHRDJGaUxF?oc=5",
+        "snippet": "2026년 11월 다이캐스팅 아연 합금 수출입 동향 계속 엇갈려: 수입은 전년 동월 대비 감소, 수출은 전월 대비 감소 &nbsp;&nbsp; Shanghai Metals Market"
       },
       {
-        "media": "대한경제",
-        "title": "고려아연 최윤범 회장, 이재명 대통령 페루 순방 동참…현지 광산기업과 10년 원료 계약",
-        "date": "2026-12-18 06:43",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RWHN5LTYxaU1mY3RWYVlfbWRTaVF1MkhfbFNzMUFrQ1V6eU12NV9GejVYakhNLWowdVhBVzE1eEdxVHRFUnRGel9KTXpzQkp2aUlHQlpJNjhMTjVvb0VYeFNHRGlmMnRFRDRmT1puSC1rdms?oc=5",
-        "snippet": "고려아연 최윤범 회장, 이재명 대통령 페루 순방 동참…현지 광산기업과 10년 원료 계약 &nbsp;&nbsp; 대한경제"
+        "media": "굿모닝경제",
+        "title": "고려아연, 중장기 성장 포인트는 '프로젝트 크루서블'·'희소금속'",
+        "date": "2026-12-17 21:30",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE85elhjUkoxY0hNRHFFOUR5T1FhempMcnJZRnlrRTNWVzZ1WWJkQVBjT2RZTzBLdkJxNC0zdUxLLU5WS0F6c2tEZ2dqR0lmTVRkRnZ1aWZpTldpdG9RTDg4d3d0UHc1S2F1TVV2Mg?oc=5",
+        "snippet": "고려아연, 중장기 성장 포인트는 '프로젝트 크루서블'·'희소금속' &nbsp;&nbsp; 굿모닝경제"
       }
     ]
   },
   {
-    "id": "rep_2026-12-23_lead",
+    "id": "rep_2026-12-24_lead",
     "metal_key": "lead",
     "name_kr": "납 (연)",
     "name_en": "Lead",
     "category": "lead",
     "badge": "LME 연",
-    "title": "[2026-12-23] 납 (연) 일일 리포트: 동절기 차량용 납축전지 교체 시즌 진입에 따른 계절적 수요 발생",
-    "date": "2026-12-23",
-    "pub_datetime": "2026년 12월 23일(수) 09:00 정기고시",
+    "title": "[2026-12-24] 납 (연) 일일 리포트: 동절기 차량용 납축전지 교체 시즌 진입에 따른 계절적 수요 발생",
+    "date": "2026-12-24",
+    "pub_datetime": "2026년 12월 24일(목) 09:00 정기고시",
     "author": "MetalsTerminal Scrap Desk",
-    "article_url": "articles/2026-12-23-lead.html",
-    "current_price": "2,507 원/kg",
-    "raw_usd": "$1,873/t",
+    "article_url": "articles/2026-12-24-lead.html",
+    "current_price": "2,528 원/kg",
+    "raw_usd": "$1,890/t",
     "ai_analysis": {
       "engine": "Gemini Flash",
       "issue_verdict": "단순 시황 (동절기 차량용 납축전지 교체 시즌 진입에 따른 계절적 수요 발생)",
@@ -289,10 +289,10 @@
     "recent_news": [
       {
         "media": "페로타임즈",
-        "title": "[LME-1218] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납",
-        "date": "2026-12-21 00:10",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mUERPNmlvcEdSempXR1pwN0ZRMnYxRFRhLWZyTjVDZ2xDcHJidnFWTHNESWFmQ2FIckx1dmd4OVNDT2gxa0R5blhnUkNXeW1nX3pSd0xDbzhGUFlfUUpyZkN0aExwQ3lKS05fVg?oc=5",
-        "snippet": "[LME-1218] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납 &nbsp;&nbsp; 페로타임즈"
+        "title": "[LME-1222] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납",
+        "date": "2026-12-23 00:10",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94b3NHN2hXdXdhSG9YbkR6dkliaG1RQktsSWp1ZXR6Q2NhUDN2RGxRTUNTS3dZUEVKY2tmaWJfU05KYmlRRkdkakcwV01aYlNySlUteHdkVlFJMkdCMGg4SW43VG02QzhBMm1SRw?oc=5",
+        "snippet": "[LME-1222] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납 &nbsp;&nbsp; 페로타임즈"
       },
       {
         "media": "비건뉴스",
@@ -316,28 +316,28 @@
         "snippet": "[구리 시황] 칠레 로스 브론세스 광산 가동 중단에 반등…LME 재고는 증가 &nbsp;&nbsp; 산업일보"
       },
       {
-        "media": "페로타임즈",
-        "title": "[LME-1216] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납",
-        "date": "2026-12-17 00:10",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1oQ1o3bmNXbDc0bjRGX1JsVXJJdXZXN1NDbjdJdVVabWgxbC02OG9pdF9uQUs0RzJrWWFPaXhZaHJJRHFoTDFsd0RQRVR3SU5VQmlKZGQ1enhHbmNkMGd3MEZqeC1CTXFNcElKRQ?oc=5",
-        "snippet": "[LME-1216] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납 &nbsp;&nbsp; 페로타임즈"
+        "media": "IDNFinancials",
+        "title": "산업용 금속 약세, 미국 칩 수출 규제 우려로 시장 압박",
+        "date": "2026-12-23 05:30",
+        "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNQTZMUzN0a01IdEZmN1NoRzltOW5Ob2xramdHeVp1NUNqRnhBZ3FVN3gzU3pzNUl0Z3lfT21NZVdaRThEOG5MSzE5a2I2UjlGazJSNlk1OUVZZHZwMFVyYUZSektzR2hwTGZWZFk2b2FON0NiRVY0eW54a0djUDNibER5Zk55Z0NSc3RGTGRzaE5VOC1KaEJobXVFN3MwdFhDYk1fYTJTQWlPa3JkckRJSDh4b0J6cTEtTWk5aXRSNkN0SUJld1dqQm9pMlJGLXNNeEtLMHpKWVotRE9XLWk2WnNNSC1jbXRCZF9aWlZVbmxyaXA1RklZVEktcnVvbVRLWEpHSmVBUzNfSkdVRE42OENPaU9DSDBnN004LUQwcTRFX2N0VzAwaGxhaHBtYTRUX2ZsU3lkMGxDdHdRSzBFOWlPekVoeHlNT3c5SW4wZDdPZ1dxU0F4OE5uV2N6UW8?oc=5",
+        "snippet": "산업용 금속 약세, 미국 칩 수출 규제 우려로 시장 압박 &nbsp;&nbsp; IDNFinancials"
       }
     ]
   },
   {
-    "id": "rep_2026-12-23_nickel",
+    "id": "rep_2026-12-24_nickel",
     "metal_key": "nickel",
     "name_kr": "니켈",
     "name_en": "Nickel",
     "category": "nickel",
     "badge": "LME 니켈",
-    "title": "[2026-12-23] 니켈 일일 리포트: NPI) 대량 공급에 따른 가격 상단 제약",
-    "date": "2026-12-23",
-    "pub_datetime": "2026년 12월 23일(수) 09:00 정기고시",
+    "title": "[2026-12-24] 니켈 일일 리포트: NPI) 대량 공급에 따른 가격 상단 제약",
+    "date": "2026-12-24",
+    "pub_datetime": "2026년 12월 24일(목) 09:00 정기고시",
     "author": "MetalsTerminal Scrap Desk",
-    "article_url": "articles/2026-12-23-nickel.html",
-    "current_price": "19,804 원/kg",
-    "raw_usd": "$14,802/t",
+    "article_url": "articles/2026-12-24-nickel.html",
+    "current_price": "19,856 원/kg",
+    "raw_usd": "$14,847/t",
     "ai_analysis": {
       "engine": "Gemini Flash",
       "issue_verdict": "단순 시황 (인도네시아 니켈선철(NPI) 대량 공급에 따른 가격 상단 제약)",
@@ -353,6 +353,20 @@
     },
     "recent_news": [
       {
+        "media": "디펜스투데이",
+        "title": "[글로벌 통상] 세계 니켈 3분의 2 캐는 인도네시아, 미국·중국과 동시에 협상하다",
+        "date": "2026-12-24 01:02",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4taHhyeHdrTnVYdWpmVElMdzdrUVktNmxBaGZtQm5rdlFKNWVTbGtTbTlGSTVUT0prY3dFVE9VZkM1ZkpMc0lJZng4RDFudy0yTjI3VzhOd2RQNDlfQ3g4d2MyUWlvZ0IwdnQ5el9n?oc=5",
+        "snippet": "[글로벌 통상] 세계 니켈 3분의 2 캐는 인도네시아, 미국·중국과 동시에 협상하다 &nbsp;&nbsp; 디펜스투데이"
+      },
+      {
+        "media": "스틸데일리",
+        "title": "인도네시아 니켈광석 수입 51% 증가…필리핀산 96%",
+        "date": "2026-12-21 20:00",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45OHdCRXlXUThuR0U3YWdxX3gzSzI1dk0tRHRObmV4MElBZzJkLS1qd1BfaHlteVFJQlpjQU5SbVNjd3duSTA4Mm9pNXNuOFhMOVlqUHBrcXFyY3pkekktZXJ5UEt3bHpsUmpTaFkzNWbSAXRBVV95cUxPLXkwVmF3cm9aSHNIU0pIUXRnR3l5ZjRYWVFHdWJ5RVN5aFBLajBEZVVDbE0tdEQ2Nl9HSV9xcWtteUxYVi1ZNmVNUF9Pd0ZRYkk3cHZ2bXd6cVptWlF2UE9HcXAwVGtrLWhLQVhrOHJkODlsVw?oc=5",
+        "snippet": "인도네시아 니켈광석 수입 51% 증가…필리핀산 96% &nbsp;&nbsp; 스틸데일리"
+      },
+      {
         "media": "페로타임즈",
         "title": "[LME-1221] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납",
         "date": "2026-12-22 00:10",
@@ -367,42 +381,28 @@
         "snippet": "INSG \"니켈, 2026년 10월까지 10만 9000t 공급과잉\" &nbsp;&nbsp; CNews"
       },
       {
-        "media": "대한경제",
-        "title": "LS 구자은 ‘배터리 소재 승부수’…내년 본격 시험대",
-        "date": "2026-12-22 20:00",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16SW9GdjVVS0hhWVcxcTdvLWcxWEJsNS04SlZZSFZxMXRuSGFDVGtkSEpacHVwSExKYTVvcVVjaE5DZVd2QzBFc29ZWVNESXlIaktHQTZJcWR0eTMxMXFlREZEQmhmdmZaa1NLdE91ck9IMVU?oc=5",
-        "snippet": "LS 구자은 ‘배터리 소재 승부수’…내년 본격 시험대 &nbsp;&nbsp; 대한경제"
-      },
-      {
-        "media": "페로타임즈",
-        "title": "[LME-1218] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납",
-        "date": "2026-12-21 00:10",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mUERPNmlvcEdSempXR1pwN0ZRMnYxRFRhLWZyTjVDZ2xDcHJidnFWTHNESWFmQ2FIckx1dmd4OVNDT2gxa0R5blhnUkNXeW1nX3pSd0xDbzhGUFlfUUpyZkN0aExwQ3lKS05fVg?oc=5",
-        "snippet": "[LME-1218] 비철금속 선물지표-니켈 알루미늄 아연 동 주석 납 &nbsp;&nbsp; 페로타임즈"
-      },
-      {
-        "media": "글로벌이코노믹",
-        "title": "중국, 일본엔 이트륨 98% 줄이고 한국엔 디스프로슘 40t 보냈다",
-        "date": "2026-12-23 01:10",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNkpVbkUxNGFUbWd4ZU92MFRBcW1RdmVmZXZUeUhOOHV5NnB5NjA0bGRNRU12YXJFd2llcGZrODFWcjZzVG5OZ0JJU0kyUTRaMWpBS29fQW9BU0stX09VQnhjazN6VjNSWkRLUzJhTjVqcWN1N2stRzJsMnhKY29nMDVR?oc=5",
-        "snippet": "중국, 일본엔 이트륨 98% 줄이고 한국엔 디스프로슘 40t 보냈다 &nbsp;&nbsp; 글로벌이코노믹"
+        "media": "IDNFinancials",
+        "title": "인도네시아 니켈 생산 감소에도 글로벌 시장 109,000톤 흑자",
+        "date": "2026-12-18 04:00",
+        "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQRDZJZEgza1QxWWw2azFfbHpjUHJDTnBEdVhZa2dYODE2bzQzel9ib0l3akl5LWswX3R0LVU1dTR3QXluam5oTWhjX0N0anVEWmRRUmE3eWxfQVdOdm1uX0RLa0xvSlgteWlwcFlaSUgxZnllTGZiUUZjY1VvZFozcndOUGFuNjQ1QmhWLUtyWVJuNFVvUHNiNFZTNTBRb3dGb19NbkNWdjFJTjI2V09kMm5VOFFnLVhSQmY4YjM5MHZOMDIzMjRvZ1Ztc04tc3hLR09icVYtZ1lvUzl4Qm8zM0xBc2FfVHdYN1QtSVg1Mm45amlaUl9hOWJzSmpVV2RfY1lOOTBGazhWRGhNcmcxc0ltZElrcDZmdmhqRE54enlieFVrYlB4Wjg3ZVJ3NkNxRHdsVE5oLXJsblU2Uy01QXg5bzJnM1ZnYllXLWxlNGJVV3U1TjdZa3NCS25BeWlUUkczOUtR?oc=5",
+        "snippet": "인도네시아 니켈 생산 감소에도 글로벌 시장 109,000톤 흑자 &nbsp;&nbsp; IDNFinancials"
       }
     ]
   },
   {
-    "id": "rep_2026-12-23_tin",
+    "id": "rep_2026-12-24_tin",
     "metal_key": "tin",
     "name_kr": "주석",
     "name_en": "Tin",
     "category": "tin",
     "badge": "LME 주석",
-    "title": "[2026-12-23] 주석 일일 리포트: 미얀마 주석 광산 가동 중단 장기화 및 AI 반도체 솔더 수요 증가",
-    "date": "2026-12-23",
-    "pub_datetime": "2026년 12월 23일(수) 09:00 정기고시",
+    "title": "[2026-12-24] 주석 일일 리포트: 미얀마 주석 광산 가동 중단 장기화 및 AI 반도체 솔더 수요 증가",
+    "date": "2026-12-24",
+    "pub_datetime": "2026년 12월 24일(목) 09:00 정기고시",
     "author": "MetalsTerminal Scrap Desk",
-    "article_url": "articles/2026-12-23-tin.html",
-    "current_price": "55,955 원/kg",
-    "raw_usd": "$41,820/t",
+    "article_url": "articles/2026-12-24-tin.html",
+    "current_price": "55,624 원/kg",
+    "raw_usd": "$41,591/t",
     "ai_analysis": {
       "engine": "Gemini Flash",
       "issue_verdict": "중요 이슈 발생 (미얀마 주석 광산 가동 중단 장기화 및 AI 반도체 솔더 수요 증가)",
@@ -427,19 +427,19 @@
     ]
   },
   {
-    "id": "rep_2026-12-23_platinum",
+    "id": "rep_2026-12-24_platinum",
     "metal_key": "platinum",
     "name_kr": "백금 (플래티넘)",
     "name_en": "Platinum",
     "category": "platinum",
     "badge": "NYMEX 백금",
-    "title": "[2026-12-23] 백금 (플래티넘) 일일 리포트: 수소 연료전지 장기 수요 기대 및 디젤 DPF 촉매 수요 유지",
-    "date": "2026-12-23",
-    "pub_datetime": "2026년 12월 23일(수) 09:00 정기고시",
+    "title": "[2026-12-24] 백금 (플래티넘) 일일 리포트: 수소 연료전지 장기 수요 기대 및 디젤 DPF 촉매 수요 유지",
+    "date": "2026-12-24",
+    "pub_datetime": "2026년 12월 24일(목) 09:00 정기고시",
     "author": "MetalsTerminal Scrap Desk",
-    "article_url": "articles/2026-12-23-platinum.html",
-    "current_price": "56,134 원/g",
-    "raw_usd": "$1,305/oz",
+    "article_url": "articles/2026-12-24-platinum.html",
+    "current_price": "58,633 원/g",
+    "raw_usd": "$1,364/oz",
     "ai_analysis": {
       "engine": "Gemini Flash",
       "issue_verdict": "단순 시황 (수소 연료전지 장기 수요 기대 및 디젤 DPF 촉매 수요 유지)",
@@ -457,26 +457,26 @@
       {
         "media": "원자재뉴스",
         "title": "글로벌 백금 (플래티넘) 시장 최근 수급 동향 및 가격 분석",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "url": "https://www.mining.com",
         "snippet": "백금 (플래티넘) 주요 생산 광산 및 제련소 동향, 국내 스크랩 시장 현황 분석 보고서."
       }
     ]
   },
   {
-    "id": "rep_2026-12-23_palladium",
+    "id": "rep_2026-12-24_palladium",
     "metal_key": "palladium",
     "name_kr": "팔라듐",
     "name_en": "Palladium",
     "category": "palladium",
     "badge": "NYMEX 팔라듐",
-    "title": "[2026-12-23] 팔라듐 일일 리포트: HEV) 차량 생산 호조로 저점 매수세 유입",
-    "date": "2026-12-23",
-    "pub_datetime": "2026년 12월 23일(수) 09:00 정기고시",
+    "title": "[2026-12-24] 팔라듐 일일 리포트: HEV) 차량 생산 호조로 저점 매수세 유입",
+    "date": "2026-12-24",
+    "pub_datetime": "2026년 12월 24일(목) 09:00 정기고시",
     "author": "MetalsTerminal Scrap Desk",
-    "article_url": "articles/2026-12-23-palladium.html",
-    "current_price": "38,737 원/g",
-    "raw_usd": "$900/oz",
+    "article_url": "articles/2026-12-24-palladium.html",
+    "current_price": "40,161 원/g",
+    "raw_usd": "$934/oz",
     "ai_analysis": {
       "engine": "Gemini Flash",
       "issue_verdict": "단순 시황 (가솔린 및 하이브리드(HEV) 차량 생산 호조로 저점 매수세 유입)",
@@ -494,26 +494,26 @@
       {
         "media": "원자재뉴스",
         "title": "글로벌 팔라듐 시장 최근 수급 동향 및 가격 분석",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "url": "https://www.mining.com",
         "snippet": "팔라듐 주요 생산 광산 및 제련소 동향, 국내 스크랩 시장 현황 분석 보고서."
       }
     ]
   },
   {
-    "id": "rep_2026-12-23_rhodium",
+    "id": "rep_2026-12-24_rhodium",
     "metal_key": "rhodium",
     "name_kr": "로듐",
     "name_en": "Rhodium",
     "category": "rhodium",
     "badge": "JM 로듐",
-    "title": "[2026-12-23] 로듐 일일 리포트: 존슨매티 로듐 1g당 20만원선 안착 및 희소 귀금속 공급 타이트",
-    "date": "2026-12-23",
-    "pub_datetime": "2026년 12월 23일(수) 09:00 정기고시",
+    "title": "[2026-12-24] 로듐 일일 리포트: 존슨매티 로듐 1g당 20만원선 안착 및 희소 귀금속 공급 타이트",
+    "date": "2026-12-24",
+    "pub_datetime": "2026년 12월 24일(목) 09:00 정기고시",
     "author": "MetalsTerminal Scrap Desk",
-    "article_url": "articles/2026-12-23-rhodium.html",
-    "current_price": "373,179 원/g",
-    "raw_usd": "$8,675/oz",
+    "article_url": "articles/2026-12-24-rhodium.html",
+    "current_price": "379,461 원/g",
+    "raw_usd": "$8,825/oz",
     "ai_analysis": {
       "engine": "Gemini Flash",
       "issue_verdict": "중요 이슈 발생 (존슨매티 로듐 1g당 20만원선 안착 및 희소 귀금속 공급 타이트)",
@@ -531,26 +531,26 @@
       {
         "media": "원자재뉴스",
         "title": "글로벌 로듐 시장 최근 수급 동향 및 가격 분석",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "url": "https://www.mining.com",
         "snippet": "로듐 주요 생산 광산 및 제련소 동향, 국내 스크랩 시장 현황 분석 보고서."
       }
     ]
   },
   {
-    "id": "rep_2026-12-23_gold",
+    "id": "rep_2026-12-24_gold",
     "metal_key": "gold",
     "name_kr": "금",
     "name_en": "Gold",
     "category": "gold",
     "badge": "COMEX 금",
-    "title": "[2026-12-23] 금 일일 리포트: 각국 중앙은행 탈달러화 금 매입 및 글로벌 지정학 리스크로 사상 최고...",
-    "date": "2026-12-23",
-    "pub_datetime": "2026년 12월 23일(수) 09:00 정기고시",
+    "title": "[2026-12-24] 금 일일 리포트: 각국 중앙은행 탈달러화 금 매입 및 글로벌 지정학 리스크로 사상 최고...",
+    "date": "2026-12-24",
+    "pub_datetime": "2026년 12월 24일(목) 09:00 정기고시",
     "author": "MetalsTerminal Scrap Desk",
-    "article_url": "articles/2026-12-23-gold.html",
-    "current_price": "154,975 원/g",
-    "raw_usd": "$3,603/oz",
+    "article_url": "articles/2026-12-24-gold.html",
+    "current_price": "156,261 원/g",
+    "raw_usd": "$3,634/oz",
     "ai_analysis": {
       "engine": "Gemini Flash",
       "issue_verdict": "중요 이슈 발생 (각국 중앙은행 탈달러화 금 매입 및 글로벌 지정학 리스크로 사상 최고가 랠리)",
@@ -566,25 +566,11 @@
     },
     "recent_news": [
       {
-        "media": "Mitrade",
-        "title": "금값, 2026년에도 오를까? 2027 ~ 2030년 금 시세 전망 총정리",
-        "date": "2026-12-20 08:00",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVHc4S0RjaUJUZkd3X3EzdnFiODFjanN1emVNUnhaUDRmTVdjNlVBM1UxQWFxOU9rTlN3SEhOR1ZRaEtRYlJYQ21Tc1REbEJMOTNEcWlJOG5zenRDdDg5MEx6Ynl2a1pmaElRNG14MGJGRjMwR19Pbk5VMGxiTHlvdHcwN1ZvMVhLakNj?oc=5",
-        "snippet": "금값, 2026년에도 오를까? 2027 ~ 2030년 금 시세 전망 총정리 &nbsp;&nbsp; Mitrade"
-      },
-      {
         "media": "매일일보",
         "title": "금값 고점 대비 40% 급락…내년 금 투자 어떻게 할까",
         "date": "2026-12-20 01:00",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9nWkZlT1ZNVVQtSFhFTW82QVF3eHVDR3RiQ0NRYTRCQ0JvT0lfdmxSc1VrMDdWZWpjS0lmUW9tVy0zU1ZRUlNTb2xtVmkyYWt3QU1zZmQ4d1NCbVoybFFuTmJDT1I?oc=5",
         "snippet": "금값 고점 대비 40% 급락…내년 금 투자 어떻게 할까 &nbsp;&nbsp; 매일일보"
-      },
-      {
-        "media": "위키트리",
-        "title": "오늘 금가격(금값), 3일 연속 상승... 국제 금시세 약세 속 국내 시장이 오른 이유",
-        "date": "2026-12-16 05:33",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fN2drcmd3V1RWQ1ZYV3c5UDhRZGs4TXFvUUxfVTdSa0pFczRGNFBGM2cwOS1fOXFoVmNUbWZjR1JxdGhueXBrbjNZR3FtM2hKX0ozOFd3?oc=5",
-        "snippet": "오늘 금가격(금값), 3일 연속 상승... 국제 금시세 약세 속 국내 시장이 오른 이유 &nbsp;&nbsp; 위키트리"
       },
       {
         "media": "한국경제",
@@ -599,23 +585,37 @@
         "date": "2026-12-21 23:07",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNkZYdWJ3ZWVlRE9uYkZYcHdqUUFwS3NKaHhhRUtmUEpLaEpNOGwtS29CNTQ3S29OTm1EYzJWS0ZzYnYtYkU3c3VIdW5sS3k5TXVGVWJDLUk0X015elRZX2MzcmNOYjhTRDdRN25jeUFIenZyLVlRbkp0UGdNS3UtMQ?oc=5",
         "snippet": "한 돈 110만원 넘던 금값의 추락…13년 만에 금 쓸어담은 한은 &nbsp;&nbsp; 이데일리"
+      },
+      {
+        "media": "CBC뉴스",
+        "title": "금(금값, 금시세)는?…국제·국내 각각 얼마",
+        "date": "2026-12-20 15:00",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA3VUhHVVY2eXFyZmlFUFFHaFJsb2lQWDJrdmdabFd3ekpuQllqWXBjd3ZrMng4NllJdzMtbkZXUFhVc0w0bUZ5MVAteFdXWFhfRjNxVkRHR2pjOTQwUWdPd1poQmN1YVQy?oc=5",
+        "snippet": "금(금값, 금시세)는?…국제·국내 각각 얼마 &nbsp;&nbsp; CBC뉴스"
+      },
+      {
+        "media": "한국경제TV",
+        "title": "＇지금이 살 기회?＇ 34% 폭락한 금값…＂내년 반등 열쇠는＂ 증권가 뜻밖의 전망",
+        "date": "2026-12-20 11:24",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9kLVRfTnBfT1ptUkptVmZVYTdZX1NkVzhDVm5TOVp4eWRoUU1VdW5ZSUlsMEVHR0QwbUtWSV9na2MtUDBkMFRHeFNicjd4bXhzaEhYcnlJYWZVclJmV0t1RWpFQTl1bmY4QTR0MTZJQktTeTViaXVj?oc=5",
+        "snippet": "＇지금이 살 기회?＇ 34% 폭락한 금값…＂내년 반등 열쇠는＂ 증권가 뜻밖의 전망 &nbsp;&nbsp; 한국경제TV"
       }
     ]
   },
   {
-    "id": "rep_2026-12-23_silver",
+    "id": "rep_2026-12-24_silver",
     "metal_key": "silver",
     "name_kr": "은",
     "name_en": "Silver",
     "category": "silver",
     "badge": "COMEX 은",
-    "title": "[2026-12-23] 은 일일 리포트: 태양광 패널 TOPCon 전지 및 AI 반도체 은 소비 폭증으로 공급...",
-    "date": "2026-12-23",
-    "pub_datetime": "2026년 12월 23일(수) 09:00 정기고시",
+    "title": "[2026-12-24] 은 일일 리포트: 태양광 패널 TOPCon 전지 및 AI 반도체 은 소비 폭증으로 공급...",
+    "date": "2026-12-24",
+    "pub_datetime": "2026년 12월 24일(목) 09:00 정기고시",
     "author": "MetalsTerminal Scrap Desk",
-    "article_url": "articles/2026-12-23-silver.html",
-    "current_price": "1,777 원/g",
-    "raw_usd": "$41.30/oz",
+    "article_url": "articles/2026-12-24-silver.html",
+    "current_price": "1,813 원/g",
+    "raw_usd": "$42.16/oz",
     "ai_analysis": {
       "engine": "Gemini Flash",
       "issue_verdict": "중요 이슈 발생 (태양광 패널 TOPCon 전지 및 AI 반도체 은 소비 폭증으로 공급 부족 심화)",
@@ -633,7 +633,7 @@
       {
         "media": "원자재뉴스",
         "title": "글로벌 은 시장 최근 수급 동향 및 가격 분석",
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "url": "https://www.mining.com",
         "snippet": "은 주요 생산 광산 및 제련소 동향, 국내 스크랩 시장 현황 분석 보고서."
       }
